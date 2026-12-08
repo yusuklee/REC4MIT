@@ -21,7 +21,7 @@ Rec4Mit은 사용자의 최근 뉴스 열람 이력을 보고 <b>다음에 읽�
 <hr>
 
 
-![alt text](image.png)
+![Rec4Mit 모델 구조 (논문 그림)](image.png)
 
 <hr>
 
